@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact Sara using the portfolio contact form."><title>Contact | Sara IT Portfolio</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site-header"><div class="container nav-wrap">
+  <a class="brand" href="index.html">Sara<span>.</span>IT</a>
+  <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+  <nav class="nav-links" aria-label="Main navigation"><a href="index.html" class="" >Home</a><a href="about.html" class="" >About</a><a href="projects.html" class="" >Projects</a><a href="skills.html" class="" >Skills</a><a href="contact.html" class="active" aria-current="page">Contact</a></nav>
+</div></header>
+<main>
+<section class="container page-hero"><span class="eyebrow">Let's connect</span><h1>Contact me</h1><p>Have a question, suggestion or project idea? Use the form below. The form demonstrates client-side validation and does not send messages to a server.</p></section>
+<section class="section white"><div class="container contact-grid"><article class="card"><h2>Say hello</h2><p class="muted">I’m happy to hear feedback, discuss learning opportunities and connect with people who enjoy technology.</p><h3>What to include</h3><ul class="list"><li>Your name</li><li>A valid email address</li><li>A short, clear message</li></ul></article>
+<form class="contact-form" id="contactForm" novalidate><h2>Send a message</h2>
+<div class="field"><label for="name">Name</label><input id="name" name="name" type="text" placeholder="Your name"><small class="error" id="nameError"></small></div>
+<div class="field"><label for="email">Email</label><input id="email" name="email" type="email" placeholder="name@example.com"><small class="error" id="emailError"></small></div>
+<div class="field"><label for="message">Message</label><textarea id="message" name="message" placeholder="Write your message..."></textarea><small class="error" id="messageError"></small></div>
+<button class="btn" type="submit">Submit message</button><div class="success" id="formSuccess" role="status"></div></form></div></section>
+</main>
+<footer class="site-footer"><div class="container footer-wrap">
+  <p>© 2026 Sara IT Portfolio · Built with HTML, CSS and JavaScript.</p>
+  <p><a href="contact.html">Get in touch</a> · <a href="projects.html">View projects</a></p>
+</div></footer>
+<script src="js/main.js"></script>
+</body></html>
